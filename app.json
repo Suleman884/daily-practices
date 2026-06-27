@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Daily Practices",
+    "slug": "daily-practices",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "dailypractices",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F4F6F4"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.suleman786.daily-practices"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

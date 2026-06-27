@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+
+# Generated native projects (Expo Prebuild / CNG) — regenerate with `expo prebuild`
+/ios/
+/android/
+
+dist/
+web-build/
+*.log
+.DS_Store
+*.orig.*
+.env*.local
+coverage/
